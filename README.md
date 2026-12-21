@@ -6,8 +6,8 @@ PDF mirrors of my academic papers, hosted for direct download and for embedding 
 
 | Slug | Title | Canonical | Series |
 |---|---|---|---|
-| [`qft-observer-elimination.pdf`](./qft-observer-elimination.pdf) | Observers in quantum field theory cannot be fundamental excitations | [10.5281/zenodo.21672643](https://doi.org/10.5281/zenodo.21672643) | Quantum Observers, 1 of 3 |
-| [`qft-observer-mechanism.pdf`](./qft-observer-mechanism.pdf) | Fermionic Matter Currents as the QFT Observer Mechanism | [10.3390/quantum8040106](https://doi.org/10.3390/quantum8040106) | Quantum Observers, 2 of 3 |
+| [`qft-observer-elimination.pdf`](./qft-observer-elimination.pdf) | Observers in quantum field theory cannot be fundamental excitations | [philpapers.org/rec/TANOIQ](https://philpapers.org/rec/TANOIQ) | Quantum Observers, 1 of 3 |
+| [`qft-observer-mechanism.pdf`](./qft-observer-mechanism.pdf) | Fermionic Matter Currents as the QFT Observer Mechanism | [philarchive.org/rec/TANMCA-11](https://philarchive.org/rec/TANMCA-11) | Quantum Observers, 2 of 3 |
 | [`qft-observer-updating.pdf`](./qft-observer-updating.pdf) | Selecting unique outcomes in spacetime through matter currents | [philpapers.org/rec/TANSUO](https://philpapers.org/rec/TANSUO) | Quantum Observers, 3 of 3 |
 | [`master-equation.pdf`](./master-equation.pdf) | Spacetime as a Functional of Matter | [philpapers.org/rec/TANSAA-16](https://philpapers.org/rec/TANSAA-16) | Wave Relativity, 1 of 3 |
 | [`classical-prejudice-in-quantum-gravity.pdf`](./classical-prejudice-in-quantum-gravity.pdf) | Classical Prejudice in Quantum Gravity |  | Wave Relativity, 2 of 3 |
